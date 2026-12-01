@@ -105,15 +105,6 @@ An automation project designed to manage business leads using workflows, Python 
 </div>
 
 ---
-
-##  Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=senaan-ins&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
 ---
 
 ##  Connect With Me
