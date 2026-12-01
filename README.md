@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# Hi there, I'm Mohammed Senaan! 👋
+# Hi there, I'm Mohammed Senaan! 
 
 ### Software Engineering Student | AI & Automation Enthusiast
 
@@ -21,22 +21,22 @@ Building, learning, experimenting, and turning ideas into real-world solutions.
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 2nd Year Computer Science Engineering Student.
-- 💻 Passionate about Software Development and Artificial Intelligence.
-- 🐍 Prefer working with Python.
-- 🤖 Exploring AI, Machine Learning and Automation.
-- 🛠️ Interested in building practical, real-world software solutions.
-- 🏆 Interested in hackathons, innovation and problem-solving.
-- 🎯 Working towards becoming a skilled Software Engineer.
-- 🌱 Always learning and improving.
+-  2nd Year Computer Science Engineering Student.
+-  Passionate about Software Development and Artificial Intelligence.
+-  Prefer working with Python.
+-  Exploring AI, Machine Learning and Automation.
+-  Interested in building practical, real-world software solutions.
+-  Interested in hackathons, innovation and problem-solving.
+-  Working towards becoming a skilled Software Engineer.
+-  Always learning and improving.
 
 > "More Quality, Better Results and Better Builds."
 
 ---
 
-## 💻 Tech Stack
+##  Tech Stack
 
 ### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -53,7 +53,7 @@ Building, learning, experimenting, and turning ideas into real-world solutions.
 
 ---
 
-## 🧠 Areas of Interest
+##  Areas of Interest
 
 - Artificial Intelligence & Machine Learning
 - AI Automation
@@ -65,26 +65,26 @@ Building, learning, experimenting, and turning ideas into real-world solutions.
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
-### 🌱 CropCare AI
+###  CropCare AI
 An offline-first crop disease detection application designed to help farmers identify crop diseases using AI.
 
 **Focus:** Flutter, AI/ML, Offline Processing.
 
-### 🏛️ AICTE Grievance Intelligence Hub
+###  AICTE Grievance Intelligence Hub
 An intelligent grievance management prototype focused on analyzing and organizing student grievances.
 
 **Focus:** Python, Streamlit, Data Analysis.
 
-### 🤖 AI Business Assistant – Lead Management System
+###  AI Business Assistant – Lead Management System
 An automation project designed to manage business leads using workflows, Python logic and AI.
 
 **Focus:** n8n, Python, Ollama, Google Sheets.
 
 ---
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Python Development
 - Data Structures & Algorithms
@@ -94,7 +94,7 @@ An automation project designed to manage business leads using workflows, Python 
 
 ---
 
-## 📊 GitHub Statistics
+##  GitHub Statistics
 
 <div align="center">
 
@@ -106,7 +106,7 @@ An automation project designed to manage business leads using workflows, Python 
 
 ---
 
-## 🔥 Contribution Streak
+##  Contribution Streak
 
 <div align="center">
 
@@ -116,7 +116,7 @@ An automation project designed to manage business leads using workflows, Python 
 
 ---
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
@@ -130,7 +130,7 @@ An automation project designed to manage business leads using workflows, Python 
 
 <div align="center">
 
-### 💡 Learn. Build. Improve. Repeat.
+###  Learn. Build. Improve. Repeat.
 
 **More Quality. Better Results. Better Builds.**
 
